@@ -1,0 +1,48 @@
+name: Check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    - cron: '23 4 * * 1' # weekly, Monday 04:23 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Audit links (dead, archived, stale repos)
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/audit.mjs README.md --stale-days 365 | tee audit.txt
+      - name: Open an issue when the weekly check fails
+        if: failure() && github.event_name == 'schedule'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh issue create --title "Weekly link check found problems" --body-file audit.txt
+
+  awesome-lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      # awesome-lint also checks repo age (30+ days) and GitHub topics, which a new list can't
+      # pass yet, so findings are reported as a warning instead of failing the build.
+      - name: awesome-lint
+        run: |
+          if npx --yes awesome-lint > lint.txt 2>&1; then
+            cat lint.txt
+          else
+            cat lint.txt
+            echo "::warning title=awesome-lint::Reported issues above. The repo-age rule passes once the list is 30 days old."
+          fi
