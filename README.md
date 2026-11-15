@@ -8,12 +8,32 @@
 
 > VC firms around the world, plus the accelerators, fellowships and grants you can apply to, with their deadlines.
 
-<p align="center">Updated regularly · Last update 7 November 2026 · <a href="contributing.md">Report a change</a></p>
+<p align="center">Updated regularly · Last update 15 November 2026 · <a href="contributing.md">Report a change</a></p>
 
 ## Contents
 
+- [Upcoming Deadlines](#upcoming-deadlines)
 - [Accelerators & Programs](#accelerators--programs)
 - [VC Firms](#vc-firms)
+
+## Upcoming Deadlines
+
+Dated deadlines, soonest first. Programs that take applications any time are in the tables below.
+
+| Deadline              | Program                                                                                    | Region | For                                                                            |
+| --------------------- | ------------------------------------------------------------------------------------------ | ------ | ------------------------------------------------------------------------------ |
+| 2&nbsp;Dec&nbsp;2026  | [MassChallenge](https://apply.masschallenge.org/mcch-sustainable-materials-challenge-2027) | Global | MC Switzerland 2027 Food and Materials Challenges (extended deadline)          |
+| 4&nbsp;Dec&nbsp;2026  | Entrepreneur First (Bangalore)                                                             | India  | Winter 2027 (2nd selection round); AI Infra 2027 by 2026-12-14; start Feb 2027 |
+| 5&nbsp;Dec&nbsp;2026  | BIRAC Femtech Call for Proposals                                                           | India  | Extended deadline, 5:30 pm IST                                                 |
+| 6&nbsp;Dec&nbsp;2026  | Conception X (Venture Scientist 100)                                                       | Europe | For Spring 2027 cohorts (Venture Scientist 100 and Raise)                      |
+| 18&nbsp;Dec&nbsp;2026 | QSTP Accelerate                                                                            | MENA   | Applications open; MVP required and relocation to Qatar                        |
+| 27&nbsp;Dec&nbsp;2026 | AppWorks Accelerator                                                                       | Taiwan | AW#34 final close; first round closed Nov 29; kickoff Mar 9, 2027              |
+| 31&nbsp;Dec&nbsp;2026 | iDEX (Innovation for Defence Excellence)                                                   | India  | Open Challenge closes 31 Dec 2026, 11:59 PM                                    |
+| 10&nbsp;Jan&nbsp;2027 | Entrepreneur First (London)                                                                | Europe | London Program, Spring 2027 (starts April 2027)                                |
+| 15&nbsp;Jan&nbsp;2027 | Google for Startups Accelerator: Sovereign AI                                              | Europe | Opened 2026-11-17; kick-off Apr 2027, Demo Day Jul 2027                        |
+| 20&nbsp;Jan&nbsp;2027 | EIC Accelerator                                                                            | Europe | Full-application cut-off; later 2027 cut-offs Mar 17, Sep 1, Nov 4             |
+| 20&nbsp;Jan&nbsp;2027 | Innovate UK: Increasing Energy Efficiency of AI Systems (Strand 1)                         | Europe | Closes 11:00 UK time; open to startups, spin-outs and UK SMEs                  |
+| 9&nbsp;Feb&nbsp;2027  | [Founder Institute](https://fi.co/faq)                                                     | Global | Hyderabad Spring 2027 early deadline (final 2027-04-06); varies by chapter     |
 
 ## Accelerators & Programs
 
