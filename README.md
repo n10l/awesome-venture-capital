@@ -8,7 +8,7 @@
 
 > VC firms around the world, plus the accelerators, fellowships and grants you can apply to, with their deadlines.
 
-<p align="center">Updated regularly · Last update 15 November 2026 · <a href="contributing.md">Report a change</a></p>
+<p align="center">Updated regularly · Last update 19 November 2026 · <a href="contributing.md">Report a change</a></p>
 
 ## Contents
 

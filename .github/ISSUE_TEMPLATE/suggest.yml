@@ -1,0 +1,28 @@
+name: Suggest an addition
+description: Propose something for the list
+title: "Add: "
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Name
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Official link
+    validations:
+      required: true
+  - type: input
+    id: section
+    attributes:
+      label: Section
+      placeholder: "e.g. Accelerators & Programs › India, VC Firms › Europe"
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it belongs here
+      description: One or two sentences, with a source if you have one.
+    validations:
+      required: true
