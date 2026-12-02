@@ -8,13 +8,14 @@
 
 > VC firms around the world, plus the accelerators, fellowships and grants you can apply to, with their deadlines.
 
-<p align="center">Updated regularly · Last update 19 November 2026 · <a href="contributing.md">Report a change</a></p>
+<p align="center">Updated regularly · Last update 2 December 2026 · <a href="contributing.md">Report a change</a></p>
 
 ## Contents
 
 - [Upcoming Deadlines](#upcoming-deadlines)
 - [Accelerators & Programs](#accelerators--programs)
 - [VC Firms](#vc-firms)
+- [Related](#related)
 
 ## Upcoming Deadlines
 
@@ -521,6 +522,10 @@ Dated deadlines, soonest first. Programs that take applications any time are in 
 | [OMERS Ventures](https://www.omersventures.com/) | Multi-stage | Series A | Fintech, vertical software, enterprise apps, AI | [Email on site](https://www.omersventures.com/contact-us) |
 | [Golden Ventures](https://golden.ventures/)      | Seed        | Seed     | Technology                                      | Email on site (on site)                                   |
 | [Panache Ventures](https://www.panache.vc/)      | Seed        | Pre-seed | Technology                                      | [Online form](https://www.panache.vc/pitch-us)            |
+
+## Related
+
+- [Awesome Future Engineer](https://github.com/n10l/awesome-future-engineer#readme) - What engineering students should learn in the AI era.
 
 ## Contributing
 
