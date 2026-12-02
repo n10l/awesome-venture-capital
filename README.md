@@ -525,6 +525,9 @@ Dated deadlines, soonest first. Programs that take applications any time are in 
 
 ## Related
 
+- [Awesome Startup Credits](https://github.com/n10l/awesome-startup-credits#readme) - Free credits and perks for startups.
+- [Awesome Investing Careers](https://github.com/n10l/awesome-investing-careers#readme) - How to break into VC, private equity, hedge funds and public markets.
+- [Awesome Latest](https://github.com/n10l/awesome-latest#readme) - What's trending in tech right now.
 - [Awesome Future Engineer](https://github.com/n10l/awesome-future-engineer#readme) - What engineering students should learn in the AI era.
 
 ## Contributing
